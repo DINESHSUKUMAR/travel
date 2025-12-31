@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sample Website</title>
+
+    <style>
+
+        .b{
+    color: #2deef5;
+    font-weight: 700;
+    font-size: 1.4rem;
+}
+
+.menu-color a{
+    color:#2deef5 !important;
+    margin-left: 10px;
+    transition: 0.3s;
+
+}
+.brand-color{
+    color: #2deef5 !important;
+    font-family: 'Poppins',sans-serif;
+    font-weight: 700;
+}
+
+
+
+
+.menu-color .nav-link:hover{
+    
+    color:#ffffff
+}
+
+.custom-nav{
+    background-color: #0a0a0a !important;
+
+}
+#hero {
+            background: url('bg7.jpg')center/cover no-repeat;
+            height: 80vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color:#2deef5;
+
+            
+        }
+
+        #places{
+            color: #0a0a0a;
+            
+        }
+        #packages{
+            color: #0a0a0a;
+            
+        }
+       
+
+        
+        
+
+        #outputBox {
+
+    margin-top: 20px;
+
+    padding: 15px;
+
+    background: rgba(172, 167, 167, 0.87);
+
+    border-radius: 10px;
+
+    color: white;
+
+    display: none;
+
+}
+
+#outputImage {
+
+    width: 250px;
+
+    border-radius: 10px;
+
+    margin-top: 15px;
+}
+        .tour-card img {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .search-box{
+    background: white;
+    border-radius: 50px;
+    padding:15px;
+}
+
+.row{
+    background-color: aliceblue;
+    
+}
+.navbar-brand{
+    color: #2deef5;
+}
+
+
+
+
+
+
+
+
+
+
+
+.activity-card {
+            transition: transform 0.3s;
+            height: 100%; /* Ensures all cards in a row are the same height */
+        }
+        .activity-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+        }
+        .card-img-top-container {
+            position: relative;
+            /* Ensures image has a fixed aspect ratio */
+            padding-top: 60%; 
+        }
+        .card-img-top-custom {
+            position: absolute;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .sale-badge {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            z-index: 10;
+        }
+        .tag-badge {
+            font-size: 0.75rem;
+            padding: 0.3em 0.6em;
+            margin-right: 5px;
+            margin-bottom: 5px;
+            
+        }
+        .tag-grey { background-color:rgba(128,128,128,0.918); color:#e6f0ff; }
+        .tag-orange { background-color: #fd7e14; color: #e6f0ff; }
+        .tag-green { background-color: #198754 ;color: #e6f0ff; }
+        .tag-pink{ background-color:rgba(177, 5, 125, 0.712); color:#e6f0ff;}
+        .tag-blue{ background-color: #0d6efd; color: #e6f0ff;}
+        .rating-stars { color: #ffc107; }
+
+
+
+        /* Subscribe Banner */
+.subscribe-box {
+    background-image: url('bg8.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 25px;
+    padding: 60px 40px;
+    color: white;
+}
+
+.subscribe-inner {
+    background: rgba(0,0,0,0.75);
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 480px;
+}
+
+    .infinite-gallery {
+    width: 100%;
+    overflow: hidden;
+    background: #fff;
+}
+
+.scroll-container {
+    display: flex;
+    gap: 0;
+    animation: scroll 25s linear infinite;
+}
+
+.scroll-container img {
+    width: 300px;            /* Change size if needed */
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* Animation */
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .scroll-container img {
+        width: 200px;
+        height: 160px;
+    }
+}
+
+@media (max-width: 480px) {
+    .scroll-container img {
+        width: 150px;
+        height: 120px;
+    }
+}
+
+.footer-bg {
+
+        background-image: url('backg1.jpg');
+
+        background-size: cover;
+
+        background-position: center;
+
+        background-repeat: no-repeat;
+
+        padding: 60px 0;
+
+        color: white;
+
+        position: relative;
+
+    }
+
+
+    .footer-bg::before {
+
+        content: "";
+
+        position: absolute;
+
+        top: 0;
+
+        left: 0;
+
+        width: 100%;
+
+        height: 100%;
+
+        background: rgba(0,0,0,0.6); /* Dark overlay */
+
+    }
+
+
+    .footer-content {
+
+        position: relative;
+
+        z-index: 2;
+
+    }
+
+
+    .social-icons a {
+
+        font-size: 22px;
+
+        margin-right: 15px;
+
+        color: #fff;
+
+        transition: 0.3s;
+
+    }
+
+
+    .social-icons a:hover {
+
+        color: #00d9ff;
+
+    }
+
+
+
+
+
+
+
+    </style>
+
+    <!-- Bootstrap CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+
+     
+
+    <!--icon cdn-->
+     <!-- Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons CDN -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+
+
+  
+
+
+    
+</head>
+
+<body class="bg-light">
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark custom-nav fixed-top" >
+    <div class="container">
+        <a class="navbar-brand brand-color" href="#hero"><img src="globe.png"width="30"alt="travel log">  Travel Territory</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto menu-color" > 
+                <li class="nav-item "><a class="nav-link b" href="#hero">Home</a></li>
+                <li class="nav-item "><a class="nav-link b " href="#places">Tours</a></li>
+                <li class="nav-item "><a class="nav-link b " href="#packages">Packages</a></li>
+                <li class="nav-item "><a class="nav-link b " href="#subscribe">Subscriptions</a></li>
+                <li class="nav-item "><a class="nav-link b" data-bs-toggle="modal" data-bs-target="#loginModal" href="#">Login</a></li>
+                
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+<!--<section id="hero">
+    <div class="text-center">
+        <h1 class="display-3 fw-bold">Explore The World</h1>
+        <p class="lead">Find the best tours & travel experiences</p>
+        <div class="search-box mt-4 d-flex gap-3">
+                    
+                    <input type="text" class="form-control" placeholder="Where To?">
+                    <input type="date" class="form-control">
+                    <button class="btn btn-success px-4">Search</button>
+
+
+                    
+
+                    </div><br>
+        <a href="#" class="btn btn-default btn-lg" style="background-color: #2deef5;">Book Now</a>
+    </div>
+
+
+
+
+</section>-->
+
+
+
+<!-- HERO SECTION -->
+
+<section id="hero">
+
+    <div class="text-center">
+
+
+        <h1 class="display-3 fw-bold">Explore The World</h1>
+
+        <p class="lead">Find the best tours & travel experiences</p>
+
+
+        <form id="searchForm" class="search-box mt-4 d-flex gap-3 justify-content-center">
+
+            <input type="text" id="placeInput" class="form-control w-25" placeholder="Where To?" required>
+
+            <input type="date" id="dateInput" class="form-control w-25" required>
+
+            <input type="submit" class="btn btn-success px-4" value="Search"><br><br>
+            
+        </form>
+        <button id="bookNowBtn" class="btn btn-info btn-lg mt-3 px-4">Book Now</button>
+
+        
+
+
+        <!-- RESULT BOX -->
+
+        <div id="outputBox">
+
+            <h4 id="packageTitle"></h4>
+
+            <p id="packagePrice"></p>
+
+            <img id="outputImage" src="" alt="">
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- POPUP MODAL -->
+
+<div class="modal fade" id="resultModal">
+
+  <div class="modal-dialog">
+
+    <div class="modal-content">
+
+
+      <div class="modal-header bg-dark text-white">
+
+        <h5 class="modal-title">Search Result</h5>
+
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+
+      </div>
+
+
+      <div class="modal-body" id="modalMessage" style="font-size:18px;"></div>
+
+
+    </div>
+
+  </div>
+
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+    <!--features for traveling-->
+
+ <!--  feature 1-->
+   
+   
+ <div class="container text-center my-5">
+        <div class="row g-4">
+
+
+            
+            <div class="col-md-3">
+            <img src="travel.png" width="60"class="mb-3">
+        
+            
+            <h4 class=" fw-bold mt-3">Discover Globe</h4>
+            <p class="text-muted">Find attraction, adventures & more......</p>
+        </div>
+
+          <!--feature 2-->
+             <div class="col-md-3">
+            <img src="handshake.png"width="60"class="mb-3">
+             
+            <h4 class="fw-bold mt-3">Enjoy deals & delights</h4>
+            <p class="text-muted">Great activities & prices......</p>
+        </div>
+
+
+          <!--feature 3-->
+
+           <div class="col-md-3">
+           <img src="beach.png" width="60"class="mb-3">
+            
+            <h4 class=" fw-bold mt-3">Exploring made easy</h4>
+            <p class="text-muted">Book and easy cancel for easily Exploring</p>
+        </div>
+
+      <!--  feature 4-->
+
+       <div class="col-md-3">
+       <img src="certificate.png" width="60"class="mb-3">
+               
+         <h4 class="fw-bold mt-3">Travel you can trust</h4>
+            <p class="text-muted">Read reviews & get reliable support</p>
+        </div>
+
+
+        </div>
+    </div>
+
+
+    
+
+
+
+
+
+
+
+<!-- POPULAR TOURS -->
+
+<section id="places">
+<div class="container my-5">
+    <h2 class="text-center mb-4">Popular Tours</h2>
+
+    <div class="row g-4">
+         <!--Tour 1 -->
+        <div class="col-md-4">
+            <div class="card shadow tour-card">
+                <img src="tower.jpg" class="card-img-top" alt="">
+                <div class="card-body">
+                    <h5 class="card-title">Paris City Tour</h5>
+                    <p class="card-text">Enjoy 3 days in the city of lights.</p>
+                    <a href="#" class="btn btn-primary">Book Now</a>
+                </div>
+            </div>
+        </div>
+
+         <!--Tour 2 -->
+        <div class="col-md-4">
+            <div class="card shadow tour-card">
+                <img src="mal.jpg" class="card-img-top" alt="">
+                <div class="card-body">
+                    <h5 class="card-title">Maldives Beach</h5>
+                    <p class="card-text">Relax on beautiful crystal beaches.</p>
+                    <a href="#" class="btn btn-primary">Book Now</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tour 3--> 
+        <div class="col-md-4">
+            <div class="card shadow tour-card">
+                <img src="safari.jpg" class="card-img-top" alt="">
+                <div class="card-body">
+                    <h5 class="card-title">Dubai Desert Safari</h5>
+                    <p class="card-text">Adventure with dune bashing & camel rides.</p>
+                    <a href="#" class="btn btn-primary ">Book Now</a>
+                </div>
+            </div>
+        </div>
+</section>
+
+
+<!--packages ..-->
+
+<!--pack 1...-->
+<section id="packages">
+     
+
+<div class="container my-5">
+        <h2 class="text-center mb-4">Popular Packages</h2>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            
+            <div class="col">
+                <div class="card shadow-sm activity-card">
+                    <div class="card-img-top-container">
+                        <img src="pack1.jpg" class="card-img-top-custom" alt="Great Wall of China">
+                        <span class="badge bg-danger sale-badge">On Sale</span>
+                    </div>
+                    
+                    <div class="card-body d-flex flex-column">
+                        <p class="card-text text-muted mb-1 small">China</p>
+                        <h5 class="card-title fw-bold mb-2">Small Group Tour - Mutianyu Great Wall, Summer Palace </h5>
+                        
+                        <div class="d-flex align-items-center mb-3">
+                            <span class="rating-stars me-1">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </span>
+                            <span class="fw-bold me-1 small">5.00</span>
+                            <span class="text-muted small">(1 reviews)</span>
+                        </div>
+                        
+                        <div class="d-flex flex-wrap mb-3">
+                          <!--  <span class="badge tag-badge tag-grey">Escorted Tour</span>
+                            <span class="badge tag-badge tag-orange">Rail Tour</span>
+                            <span class="badge tag-badge tag-blue">Tour & Cruise</span>-->
+
+                            <button class="badge tag-badge tag-grey"type="button">Escorted Tour</button>
+                            <button class="badge tag-badge tag-orange"type="button">Rail Tour</button>
+                            <button class="badge tag-badge tag-blue"type="button">Tour & Cruise</button>
+                            
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center border-top pt-2 mt-auto">
+                            <div>
+                                <small class="text-muted d-block">From</small>
+                                <span class="fs-5 fw-bold text-dark">$79.00</span>
+                            </div>
+                            <div class="text-end">
+                                <span class="text-muted small">
+                                    <i class="far fa-clock"></i> 4 nights
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!--pack2...-->
+
+            <div class="col">
+                <div class="card shadow-sm activity-card">
+                    <div class="card-img-top-container">
+                        <img src="pack2.jpg" class="card-img-top-custom" alt="Thailand Phi Phi Islands">
+                        <span class="badge bg-danger sale-badge">On Sale</span>
+                    </div>
+                    
+                    <div class="card-body d-flex flex-column">
+                        <p class="card-text text-muted mb-1 small">Thailand</p>
+                        <h5 class="card-title fw-bold mb-2">West Thai Wonders: Phuket, Koh Phi Phi, Rail & Beyond</h5>
+                        
+                        <div class="d-flex align-items-center mb-3">
+                            <span class="rating-stars me-1">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </span>
+                            <span class="fw-bold me-1 small">5.00</span>
+                            <span class="text-muted small">(2 reviews)</span>
+                        </div>
+                        
+                        <div class="d-flex flex-wrap mb-3">
+                            <!--<span class="badge tag-badge tag-orange">Rail Tour</span>
+                            <span class="badge tag-badge tag-pink">River Cruise</span>-->
+
+                            <button class="badge tag-badge tag-orange"type="button">Rail Tour</button>
+                            <button class="badge tag-badge tag-pink"type="button">River Cruise</button>
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center border-top pt-2 mt-auto">
+                            <div>
+                                <small class="text-muted d-block text-decoration-line-through">$250.00</small>
+                                <span class="fs-5 fw-bold text-dark">From $210.00</span>
+                            </div>
+                            <div class="text-end">
+                                <span class="text-muted small">
+                                    <i class="far fa-clock"></i> 2 days
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--pack 3-->
+
+
+            <div class="col">
+                <div class="card shadow-sm activity-card">
+                    <div class="card-img-top-container">
+                        <img src="pack3.jpg" class="card-img-top-custom" alt="Bangkok,Thailand">
+                        <span class="badge bg-danger sale-badge">On Sale</span>
+                    </div>
+                    
+                    <div class="card-body d-flex flex-column">
+                        <p class="card-text text-muted mb-1 small">Bangkok,Thailand</p>
+                        <h5 class="card-title fw-bold mb-2">Sunset Shares: A Coastal Beach city</h5>
+                        
+                        <div class="d-flex align-items-center mb-3">
+                            <span class="rating-stars me-1">
+                                <i class="fas fa-star"></i>
+                            </span>
+                            <span class="fw-bold me-1 small">0</span>
+                            <span class="text-muted small">(0 reviews)</span>
+                        </div>
+                        
+                        <div class="d-flex flex-wrap mb-3">
+                            <!--<span class="badge tag-badge tag-orange">Rail Tour</span>
+                            <span class="badge tag-badge tag-green">Wildlife</span>-->
+                            <button class="badge tag-badge tag-orange"type="button">Rail Tour</button>
+                            <button class="badge tag-badge tag-green"type="button">Wildlife</button>
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center border-top pt-2 mt-auto">
+                            <div>
+                                <small class="text-muted d-block text-decoration-line-through">$99.00</small>
+                                <span class="fs-5 fw-bold text-dark">From $79.00</span>
+                            </div>
+                            <div class="text-end">
+                                <span class="text-muted small">
+                                    <i class="far fa-clock"></i> 3 days - 2 nights
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+        
+
+            <!--pack 4....-->
+            
+            <div class="col">
+                <div class="card shadow-sm activity-card">
+                    <div class="card-img-top-container">
+                        <img src="pack4.jpg" class="card-img-top-custom" alt="Great Wall of China">
+                        <span class="badge bg-danger sale-badge">On Sale</span>
+                    </div>
+                    
+                    <div class="card-body d-flex flex-column">
+                        <p class="card-text text-muted mb-1 small">Tokyo,Japan</p>
+                        <h5 class="card-title fw-bold mb-2">Cherry Blossom and Ancient Times Experiences </h5>
+                        
+                        <div class="d-flex align-items-center mb-3">
+                            <span class="rating-stars me-1">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </span>
+                            <span class="fw-bold me-1 small">5.00</span>
+                            <span class="text-muted small">(3 reviews)</span>
+                        </div>
+                        
+                        <div class="d-flex flex-wrap mb-3">
+                          <!--  <span class="badge tag-badge tag-grey">Escorted Tour</span>
+                            <span class="badge tag-badge tag-orange">Rail Tour</span>
+                            <span class="badge tag-badge tag-blue">Tour & Cruise</span>-->
+
+                            
+                            <button class="badge tag-badge tag-orange"type="button">Rail Tour</button>
+                            <button class="badge tag-badge tag-green"type="button">Wildlife</button>
+                            
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center border-top pt-2 mt-auto">
+                            <div>
+                                <small class="text-muted d-block">From</small>
+                                <span class="fs-5 fw-bold text-dark">$79.00</span>
+                            </div>
+                            <div class="text-end">
+                                <span class="text-muted small">
+                                    <i class="far fa-clock"></i> 4 nights
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!--pack 5...-->
+
+            <div class="col">
+                <div class="card shadow-sm activity-card">
+                    <div class="card-img-top-container">
+                        <img src="pack5.jpg" class="card-img-top-custom" alt="Thailand Phi Phi Islands">
+                        <span class="badge bg-danger sale-badge">On Sale</span>
+                    </div>
+                    
+                    <div class="card-body d-flex flex-column">
+                        <p class="card-text text-muted mb-1 small">Mauritius</p>
+                        <h5 class="card-title fw-bold mb-2">Mountain Sunrise Guided Hike and Climb</h5>
+                        
+                        <div class="d-flex align-items-center mb-3">
+                            <span class="rating-stars me-1">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </span>
+                            <span class="fw-bold me-1 small">3.00</span>
+                            <span class="text-muted small">(2 reviews)</span>
+                        </div>
+                        
+                        <div class="d-flex flex-wrap mb-3">
+                            <!--<span class="badge tag-badge tag-orange">Rail Tour</span>
+                            <span class="badge tag-badge tag-pink">River Cruise</span>-->
+
+                            <button class="badge tag-badge tag-grey"type="button">Escorted Tour</button>
+                            <button class="badge tag-badge tag-orange"type="button">Rail Tour</button>
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center border-top pt-2 mt-auto">
+                            <div>
+                                <small class="text-muted d-block text-decoration-line-through">$280.00</small>
+                                <span class="fs-5 fw-bold text-dark">From $250.00</span>
+                            </div>
+                            <div class="text-end">
+                                <span class="text-muted small">
+                                    <i class="far fa-clock"></i> 5 days - 4 nights
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+<!--pack 6..-->
+            <div class="col">
+                <div class="card shadow-sm activity-card">
+                    <div class="card-img-top-container">
+                        <img src="pack6.jpg" class="card-img-top-custom" alt="Bangkok,Thailand">
+                        <span class="badge bg-danger sale-badge">On Sale</span>
+                    </div>
+                    
+                    <div class="card-body d-flex flex-column">
+                        <p class="card-text text-muted mb-1 small">Theme park,Singapore</p>
+                        <h5 class="card-title fw-bold mb-2">Alphine Gateway for Mountain Lovers</h5>
+                        
+                        <div class="d-flex align-items-center mb-3">
+                            <span class="rating-stars me-1">
+                                <i class="fas fa-star"></i>
+                            </span>
+                            <span class="fw-bold me-1 small">0</span>
+                            <span class="text-muted small">(0 reviews)</span>
+                        </div>
+                        
+                        <div class="d-flex flex-wrap mb-3">
+                            <!--<span class="badge tag-badge tag-orange">Rail Tour</span>
+                            <span class="badge tag-badge tag-green">Wildlife</span>-->
+                            <button class="badge tag-badge tag-orange"type="button">Rail Tour</button>
+                            <button class="badge tag-badge tag-pink"type="button">River Cruise</button>
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center border-top pt-2 mt-auto">
+                            <div>
+                                <small class="text-muted d-block text-decoration-line-through">$80.00</small>
+                                <span class="fs-5 fw-bold text-dark">From $60.00</span>
+                            </div>
+                            <div class="text-end">
+                                <span class="text-muted small">
+                                    <i class="far fa-clock"></i> 5 days - 4 nights
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            </div>
+    </div>
+</section>
+
+            <!-- ========== INFINITE SCROLL GALLERY ========== -->
+<div class="infinite-gallery">
+    <div class="scroll-container">
+        <!-- Row 1 (duplicate images for endless effect) -->
+        <img src="bali.jpg">
+        <img src="pack6.jpg">
+        <img src="keralaa.jpg">
+        <img src="pack4.jpg">
+        <img src="pack1.jpg">
+        <img src="pack2.jpg">
+        <img src="mal.jpg">
+        <img src="pack3.jpg">
+        <img src="safari.jpg">
+        <img src="pack5.jpg">
+
+        <!-- Duplicate row for infinite loop -->
+       <img src="bali.jpg">
+        <img src="pack6.jpg">
+        <img src="keralaa.jpg">
+        <img src="pack4.jpg">
+        <img src="pack1.jpg">
+        <img src="pack2.jpg">
+        <img src="mal.jpg">
+        <img src="pack3.jpg">
+        <img src="safari.jpg">
+        <img src="pack5.jpg">
+    </div>
+</div>
+
+<!-- =======================
+SUBSCRIBE SECTION
+======================= -->
+<section id="subscribe">
+
+<div class="container py-5">
+    <div class="subscribe-box">
+
+        <div class="subscribe-inner">
+            <h2 class="fw-bold">Subscribe & Get 20% Off</h2>
+            <p class="mb-4">
+                Join our newsletter and discover new destinations.  
+                Get 20% off at our online shop + weekly travel tips.
+            </p>
+
+            <div class="input-group">
+                <input type="email" class="form-control p-3" placeholder="Your email address">
+                <button class="btn btn-success px-4">Sign Up</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</section>
+
+<!-- FOOTER--> 
+<footer class="bg-dark text-white text-center py-4">
+    <p class="mb-1">Follow Us</p>
+
+    <div class="mb-3">
+        <a href="#" class="text-white mx-2"><i class="fab fa-facebook fa-xl"></i></a>
+        <a href="#" class="text-white mx-2"><i class="fab fa-instagram fa-xl"></i></a>
+        <a href="#" class="text-white mx-2"><i class="fab fa-twitter fa-xl"></i></a>
+        <a href="#" class="text-white mx-2"><i class="fab fa-youtube fa-xl"></i></a>
+    </div>
+
+    <p class="m-0">© 2025 Travel Territory | All Rights Reserved</p>
+</footer>
+
+
+
+                
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+           
+
+<!--modal for login-->
+
+
+<div class="modal fade" id="loginModal" tabindex="-1">
+
+  <div class="modal-dialog">
+
+    <div class="modal-content p-3">
+
+
+      <div class="modal-header">
+
+        <h5 class="modal-title">Login</h5>
+
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+
+      </div>
+
+
+      <div class="modal-body">
+        <form id="loginForm">
+
+          <div class="mb-3">
+
+            <label>Email</label>
+
+            <input type="email" class="form-control" placeholder="Enter Email" required>
+
+          </div>
+
+
+          <div class="mb-3">
+
+            <label>Password</label>
+
+            <input type="password" class="form-control" placeholder="Enter Password" required>
+
+          </div>
+
+
+          <button type="submit"class="btn btn-primary w-100">Login</button>
+
+        </form>
+
+      </div>
+
+
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+    document.getElementById("loginForm").addEventListener("submit",function(e){
+        e.preventDefault();
+
+        alert("login Successfully!");
+        //close modal after alert
+        var modal=bootstrap.Modal.getInstance(document.getElementById("loginModal"));
+        modal.hide();
+
+    });
+</script>
+
+<script>
+
+// PACKAGE DATA
+
+const packages = {
+
+    china: { price: "₹45,000", img: "bali.jpg", link: "china.html" },
+
+    india: { price: "₹25,000", img: "slide3.jpg", link: "india.html" },
+
+    bangkok: { price: "₹55,000", img: "bang.jpg", link: "bangkok.html" },
+
+    malaysia: { price: "₹48,000", img: "pack4.jpg", link: "malaysia.html" },
+
+    singapore: { price: "₹60,000", img: "pack6.jpg", link: "singapore.html" },
+
+    dubai: { price: "₹75,000", img: "safari.jpg", link: "dubai.html" },
+
+    japan: { price: "₹90,000", img: "mal.jpg", link: "japan.html" }
+
+};
+
+
+const form = document.getElementById("searchForm");
+
+const modal = new bootstrap.Modal(document.getElementById("resultModal"));
+
+
+form.addEventListener("submit", function(event){
+
+    event.preventDefault();
+
+
+    let place = document.getElementById("placeInput").value.trim().toLowerCase();
+
+    let date = document.getElementById("dateInput").value;
+
+    let modalMsg = document.getElementById("modalMessage");
+
+    let output = document.getElementById("outputBox");
+
+
+    if (packages[place]) {
+
+        modalMsg.innerHTML = "✔ Package Available for <b>" + place.toUpperCase() + "</b> on " + date;
+
+
+        document.getElementById("packageTitle").innerHTML = place.toUpperCase();
+
+        document.getElementById("packagePrice").innerHTML = "Price: " + packages[place].price;
+
+        document.getElementById("outputImage").src = packages[place].img;
+
+
+        output.style.display = "block";
+
+    } 
+
+    else {
+
+        modalMsg.innerHTML = "✘ Package Unavailable";
+
+        output.style.display = "none";
+
+    }
+
+
+    modal.show();
+
+});
+
+
+
+// BOOK NOW BUTTON EVENT
+
+document.getElementById("bookNowBtn").addEventListener("click", function () {
+
+
+    let place = document.getElementById("placeInput").value.trim().toLowerCase();
+
+
+    if (packages[place]) {
+
+        window.location.href = packages[place].link; // redirect to package page
+
+    } else {
+
+        alert("Please search a valid package first!");
+
+    }
+
+});
+
+
+    document.getElementById("bookNowBtn").addEventListener("click", function(event) {
+    event.preventDefault();
+    alert("Booking Confirmed - Adventures Awaits!");
+});
+
+
+
+
+
+
+
+</script>
+
+
+
+
+
+
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html> 
+
+
+
+
+
+
